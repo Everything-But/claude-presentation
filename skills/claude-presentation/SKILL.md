@@ -1,5 +1,5 @@
 ---
-name: presentation
+name: claude-presentation
 description: Make or extend a slide deck that teaches a topic to the team. Use when the user asks for a presentation, slides or a deck, for an outline of one, or to add a topic to an existing deck.
 ---
 

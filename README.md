@@ -1,4 +1,4 @@
-# presentation
+# claude-presentation
 
 A skill for Claude Code that makes or extends a slide deck teaching one topic to your team.
 
@@ -10,9 +10,9 @@ npx skills add Everything-But/claude-presentation
 
 Run it in the repository you want the skill in. The CLI records the skill's source and hash in `skills-lock.json`; run it again to pick up new versions.
 
-## `/presentation`
+## `/claude-presentation`
 
-Type `/presentation`, or just ask for a presentation, slides or a deck: Claude starts the skill on its own.
+Type `/claude-presentation`, or just ask for a presentation, slides or a deck: Claude starts the skill on its own.
 
 1. Reads the topic's sources: the links you give and, for a skill or doc installed in the repo, the installed copy.
 2. Writes an outline only: per slide a title, 2–4 points and one named visual, at 2–4 slides per topic, ending on a recap of the whole process. For a new deck it waits for your go.
